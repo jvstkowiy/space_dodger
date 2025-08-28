@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Space Dodger — PWA</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b1020">
+</head>
+<body style="margin:0;background:#000;color:#fff;font-family:sans-serif;">
+<canvas id="gameCanvas" width="600" height="420"></canvas>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js').catch(console.error);
+}
+</script>
+<script src="game.js"></script>
+</body>
+</html>
